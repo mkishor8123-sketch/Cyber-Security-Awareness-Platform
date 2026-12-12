@@ -1,0 +1,8 @@
+<?php $pageTitle='Phishing Awareness'; require __DIR__.'/includes/header.php'; ?>
+<section class="page-hero"><div class="container"><span>Threat guide</span><h1>Phishing Awareness</h1><p>Learn how fake messages try to trick people into revealing information or clicking harmful links.</p></div></section>
+<section class="section"><div class="container prose-grid">
+<article><h2>What is phishing?</h2><p>Phishing is fraud that uses deceptive email, text, social media, or phone messages to impersonate trusted people or organizations.</p><h2>Common warning signs</h2><ul><li>Unexpected urgent requests</li><li>Misspelled domains or strange sender addresses</li><li>Requests for passwords, OTPs, or banking details</li><li>Offers that seem too good to be true</li><li>Links or attachments you did not expect</li></ul></article>
+<aside class="warning-box"><h2>Suspicious message example</h2><blockquote>“Your account will be blocked in 30 minutes. Verify your password and OTP immediately by opening this link.”</blockquote><p><strong>Action:</strong> Do not reply or open the link. Visit the organization’s official website or use its official app.</p></aside>
+</div></section>
+<section class="section soft"><div class="container"><h2>Prevention methods</h2><div class="steps"><div><b>1</b><p>Type official addresses yourself instead of following a message link.</p></div><div><b>2</b><p>Check the sender and hover over links before opening them.</p></div><div><b>3</b><p>Enable two-factor authentication and keep recovery details private.</p></div></div></div></section>
+<?php require __DIR__.'/includes/footer.php'; ?>

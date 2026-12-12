@@ -1,0 +1,11 @@
+
+# Private configuration
+.env
+config/local.php
+
+# Temporary files
+*.log
+*.tmp
+
+# Local database backups
+*.sql.bak
